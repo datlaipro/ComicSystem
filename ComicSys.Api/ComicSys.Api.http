@@ -1,0 +1,6 @@
+@ComicSys.Api_HostAddress = http://localhost:5070
+
+GET {{ComicSys.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

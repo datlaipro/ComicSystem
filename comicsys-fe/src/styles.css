@@ -1,0 +1,14 @@
+:root{ --sidebar-w:260px; }
+*{ box-sizing:border-box; }
+html,body,#root{ height:100%; margin:0; }
+.app-shell{ display:flex; min-height:100vh; background:#f7f8fa; }
+.sidebar{
+  width:var(--sidebar-w);
+  background:#fff; border-right:1px solid #eef2f7;
+  padding:12px; position:sticky; top:0; height:100vh; overflow:auto;
+}
+.content{ flex:1; min-width:0; padding:20px; }
+.topbar{ display:flex; align-items:center; justify-content:space-between; padding:12px 0; margin-bottom:12px; }
+.table-wrap{ background:#fff; border:1px solid #eef2f7; border-radius:12px; padding:12px; }
+.form-card{ background:#fff; border:1px solid #eef2f7; border-radius:12px; padding:16px; }
+.actions{ display:flex; gap:8px; }

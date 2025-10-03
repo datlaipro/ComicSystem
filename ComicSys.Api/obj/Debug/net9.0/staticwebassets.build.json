@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "W/nJ3f0wJuHl3Kw3/ruxSQUzU1RJ93eK1uXPYoFelOQ=",
+  "Source": "ComicSys.Api",
+  "BasePath": "_content/ComicSys.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
